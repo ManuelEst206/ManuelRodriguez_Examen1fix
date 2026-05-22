@@ -22,13 +22,11 @@ public class ManuelRodriguez_Examen1 {
     
     public static void validar(){
         Scanner entrada = new Scanner(System.in);
-        String contrasena;
-        do{
-            System.out.println("Ingrese la contrasena:");
-            contrasena = entrada.nextLine();
-            System.out.println("");
+        String contrasena= entrada.nextLine();
+        
+        for (int i = 0; i < contrasena.length(); i++) {
             
-        }while();
+        }
     }
 }
 
